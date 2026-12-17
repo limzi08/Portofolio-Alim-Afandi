@@ -453,7 +453,7 @@ about: {
       socialTitle: "Sosial",
       contactTitle: "Kontak",
       status: "Terbuka untuk project",
-      rights: "© 2026 ALIM.DEV — Hak cipta dilindungi undang-undang",
+      rights: "© 2026 LIMZi — Hak cipta dilindungi undang-undang",
       madeWith: "Dibuat dengan React & Tailwind",
     },
   },
