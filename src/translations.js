@@ -92,6 +92,15 @@ export const TRANSLATIONS = {
   github: "https://github.com/limzi08/tokoku",
   demo: "",
 },
+{
+  title: "Weather Analytics Dashboard",
+  desc: "A web dashboard for analyzing daily weather data from the Open-Meteo API using Django, pandas, and Chart.js. Includes idempotent SQL data sync, city filtering, statistical summaries and 7-day rolling averages, and a JSON analysis endpoint.",
+  tags: ["Python", "Django", "pandas", "Chart.js", "SQLite", "Open-Meteo API"],
+  img: "we.png",
+  github: "https://github.com/limzi08/django-weather-analytics",
+  demo: "",
+},
+
         {
   title: "TaskFlow",
   desc: "A Kanban-style project and task management app. Users create projects, add tasks, and move them across To Do, In Progress, and Done. Includes authentication, policy-based authorization, form validation, and feature tests.",
@@ -320,6 +329,15 @@ about: {
   github: "https://github.com/limzi08/tokoku",
   demo: "",
 },
+{
+  title: "Weather Analytics Dashboard",
+  desc: "Dashboard web untuk menganalisis data cuaca harian dari Open-Meteo API menggunakan Django, pandas, dan Chart.js. Dilengkapi sinkronisasi data idempotent ke database SQL, filter kota, metrik statistik & rolling average 7 hari, serta endpoint JSON.",
+  tags: ["Python", "Django", "pandas", "Chart.js", "SQLite", "Open-Meteo API"],
+  img: "we.png",
+  github: "https://github.com/limzi08/django-weather-analytics",
+  demo: "",
+},
+
 {
   title: "TaskFlow",
   desc: "Aplikasi manajemen proyek dan tugas bergaya Kanban. Pengguna dapat membuat proyek, menambah tugas, lalu memindahkannya antar status To Do, In Progress, dan Done. Mencakup autentikasi, otorisasi berbasis policy, validasi form, dan feature test.",

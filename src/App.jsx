@@ -14,6 +14,8 @@ const ACCENT_DARK = { backgroundImage: 'linear-gradient(90deg,#7ab8ff,#d3ecff)' 
 
 
 // ── SKILL: logo SVG inline (tidak butuh internet) + persentase (ganti sesuai kemampuanmu)
+// Ganti blok `const ICON = {...}` dan `const SKILLS = [...]` di App.jsx dengan seluruh isi file ini.
+
 const ICON = {
   html: (
     <svg viewBox="0 0 24 24" className="w-full h-full">
@@ -68,7 +70,7 @@ const ICON = {
       <text x="12" y="14.7" textAnchor="middle" fontSize="7.6" fontWeight="800" fontStyle="italic" fill="#fff" fontFamily="Arial,sans-serif">php</text>
     </svg>
   ),
-   mysql: (
+  mysql: (
     <svg viewBox="0 0 24 24" className="w-full h-full">
       <ellipse cx="12" cy="8" rx="10" ry="4" fill="#4479A1" />
       <path d="M2 8v8c0 2.2 4.5 4 10 4s10-1.8 10-4V8" fill="none" stroke="#4479A1" strokeWidth="2" />
@@ -116,26 +118,130 @@ const ICON = {
       <rect x="13" y="13" width="9" height="9" fill="#FFB900" />
     </svg>
   ),
+
+  // ── Baru (dari GitHub) ──
+  python: (
+    <svg viewBox="0 0 24 24" className="w-full h-full">
+      <rect x="3" y="2.5" width="12.5" height="10" rx="4" fill="#3776AB" />
+      <rect x="8.5" y="11.5" width="12.5" height="10" rx="4" fill="#FFD43B" />
+      <circle cx="7.2" cy="5.8" r="1.1" fill="#fff" />
+      <circle cx="16.8" cy="18.2" r="1.1" fill="#3776AB" />
+    </svg>
+  ),
+  django: (
+    <svg viewBox="0 0 24 24" className="w-full h-full">
+      <rect x="2" y="2" width="20" height="20" rx="5" fill="#0C4B33" />
+      <text x="12" y="16.4" textAnchor="middle" fontSize="11" fontWeight="800" fill="#fff" fontFamily="Arial,sans-serif">dj</text>
+    </svg>
+  ),
+  pandas: (
+    <svg viewBox="0 0 24 24" className="w-full h-full">
+      <rect x="4" y="3" width="4" height="3" fill="#FFCA00" />
+      <rect x="4" y="7.5" width="4" height="12.5" fill="#150458" />
+      <rect x="10" y="3" width="4" height="17" fill="#150458" />
+      <rect x="16" y="4" width="4" height="12.5" fill="#150458" />
+      <rect x="16" y="18" width="4" height="3" fill="#E70488" />
+    </svg>
+  ),
+  sqlite: (
+    <svg viewBox="0 0 24 24" className="w-full h-full">
+      <ellipse cx="12" cy="6" rx="8" ry="3" fill="#0F80CC" />
+      <path d="M4 6v6c0 1.7 3.6 3 8 3s8-1.3 8-3V6" fill="none" stroke="#0F80CC" strokeWidth="2" />
+      <path d="M4 12v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6" fill="none" stroke="#0F80CC" strokeWidth="2" />
+    </svg>
+  ),
+  inertia: (
+    <svg viewBox="0 0 24 24" className="w-full h-full">
+      <rect x="2" y="2" width="20" height="20" rx="5" fill="#9553E9" />
+      <text x="12" y="17" textAnchor="middle" fontSize="14" fontWeight="800" fill="#fff" fontFamily="Arial,sans-serif">I</text>
+    </svg>
+  ),
+  alpine: (
+    <svg viewBox="0 0 24 24" className="w-full h-full">
+      <polygon fill="#77C1D2" points="2,19 9,7 16,19" />
+      <polygon fill="#2D3441" points="10,19 16,10 22,19" />
+    </svg>
+  ),
+  vite: (
+    <svg viewBox="0 0 24 24" className="w-full h-full">
+      <polygon fill="#646CFF" points="2,4 22,4 12,22" />
+      <polygon fill="#FFD62E" points="13.5,2 7,13.2 11.2,13.2 10,21 17,9.4 12.6,9.4" />
+    </svg>
+  ),
+  chartjs: (
+    <svg viewBox="0 0 24 24" className="w-full h-full">
+      <rect x="3.5" y="11" width="4.5" height="9" rx="1" fill="#FF6384" />
+      <rect x="9.75" y="5" width="4.5" height="15" rx="1" fill="#36A2EB" />
+      <rect x="16" y="8.5" width="4.5" height="11.5" rx="1" fill="#FFCE56" />
+    </svg>
+  ),
+  docker: (
+    <svg viewBox="0 0 24 24" className="w-full h-full">
+      <g fill="#2496ED">
+        <rect x="5" y="9" width="3" height="3" />
+        <rect x="9" y="9" width="3" height="3" />
+        <rect x="13" y="9" width="3" height="3" />
+        <rect x="9" y="5.5" width="3" height="3" />
+        <rect x="13" y="5.5" width="3" height="3" />
+        <path d="M2 13h17.2c1-.2 2-.9 2.5-2 1 .2 1.8.8 2.1 1.7-.5 4.6-4.9 8.3-11.2 8.3C6 21 3 18 2 13z" />
+      </g>
+    </svg>
+  ),
+  actions: (
+    <svg viewBox="0 0 24 24" className="w-full h-full">
+      <circle cx="12" cy="12" r="10" fill="#2088FF" />
+      <polygon fill="#fff" points="9.5,7.5 17,12 9.5,16.5" />
+    </svg>
+  ),
+  midtrans: (
+    <svg viewBox="0 0 24 24" className="w-full h-full">
+      <rect x="2" y="2" width="20" height="20" rx="5" fill="#003E9C" />
+      <text x="12" y="17" textAnchor="middle" fontSize="14" fontWeight="800" fill="#fff" fontFamily="Arial,sans-serif">M</text>
+    </svg>
+  ),
 };
+
 const SKILLS = [
+  // Frontend
   { name: 'HTML', icon: 'html', pct: 95, color: '#E34F26', note: 'Semantic structure' },
   { name: 'CSS', icon: 'css', pct: 90, color: '#1572B6', note: 'Layouts & styling' },
   { name: 'Tailwind CSS', icon: 'tailwind', pct: 72, color: '#06B6D4', note: 'Rapid utility CSS' },
   { name: 'JS Vanilla', icon: 'js', pct: 80, color: '#E5C100', note: 'Core logic & DOM' },
   { name: 'React', icon: 'react', pct: 75, color: '#38B6D8', note: 'Component-driven UI' },
   { name: 'Vue', icon: 'vue', pct: 75, color: '#41B883', note: 'Progressive frontend' },
+  { name: 'Inertia.js', icon: 'inertia', pct: 78, color: '#9553E9', note: 'Laravel + Vue bridge' },
+  { name: 'Alpine.js', icon: 'alpine', pct: 75, color: '#4FA3B8', note: 'Lightweight interactivity' },
+  { name: 'Vite', icon: 'vite', pct: 72, color: '#646CFF', note: 'Fast build tooling' },
+  { name: 'Chart.js', icon: 'chartjs', pct: 78, color: '#FF6384', note: 'Data visualization' },
+
+  // Backend & data
   { name: 'Laravel', icon: 'laravel', pct: 80, color: '#FF2D20', note: 'Backend & APIs' },
   { name: 'PHP', icon: 'php', pct: 82, color: '#777BB4', note: 'Server-side engine' },
+  { name: 'Python', icon: 'python', pct: 70, color: '#3776AB', note: 'Scripting & data' },
+  { name: 'Django', icon: 'django', pct: 70, color: '#0C4B33', note: 'Python web framework' },
+  { name: 'Pandas', icon: 'pandas', pct: 70, color: '#150458', note: 'Data analysis' },
   { name: 'MySQL', icon: 'mysql', pct: 85, color: '#4479A1', note: 'Database management' },
+  { name: 'SQLite', icon: 'sqlite', pct: 75, color: '#0F80CC', note: 'Lightweight database' },
+  { name: 'Midtrans', icon: 'midtrans', pct: 78, color: '#003E9C', note: 'Payment gateway' },
+
+  // Mobile
   // { name: 'Flutter', icon: 'flutter', pct: 75, color: '#02569B', note: 'Cross-platform app' },
   { name: 'Capacitor.js', icon: 'capacitor', pct: 70, color: '#53B9F1', note: 'Web to mobile' },
-  { name: 'LAN', icon: 'lan', pct:70, color: '#64748B', note: 'Networking' },
+
+  // Network
+  { name: 'LAN', icon: 'lan', pct: 70, color: '#64748B', note: 'Networking' },
   { name: 'IP Address', icon: 'lan', pct: 75, color: '#0EA5E9', note: 'Network config' }, // pakai ikon lan
   { name: 'Troubleshoot', icon: 'lan', pct: 70, color: '#F59E0B', note: 'Problem solving' }, // pakai ikon lan
+
+  // Tools & DevOps
   { name: 'Git', icon: 'git', pct: 78, color: '#F05032', note: 'Version control' },
   { name: 'GitHub', icon: 'git', pct: 75, color: '#181717', note: 'Collaboration' }, // pakai ikon git
+  { name: 'GitHub Actions', icon: 'actions', pct: 68, color: '#2088FF', note: 'CI/CD automation' },
+  { name: 'Docker', icon: 'docker', pct: 65, color: '#2496ED', note: 'Containerized apps' },
   { name: 'VS Code', icon: 'vscode', pct: 92, color: '#007ACC', note: 'Code editor' },
   // { name: 'Android Studio', icon: 'vscode', pct: 70, color: '#3DDC84', note: 'Android dev' }, // pakai ikon vscode
+
+  // Office
   { name: 'Excel', icon: 'microsoft', pct: 80, color: '#217346', note: 'Data processing' },
   { name: 'Word', icon: 'microsoft', pct: 85, color: '#2B579A', note: 'Documentation' },
   { name: 'PowerPoint', icon: 'microsoft', pct: 80, color: '#D24726', note: 'Presentations' },
